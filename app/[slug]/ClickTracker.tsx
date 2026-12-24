@@ -7,7 +7,7 @@ export default function ClickTracker({ link, page }: { link: Link, page: Page })
   const [showGate, setShowGate] = useState(false)
 
   async function handleClick(e: React.MouseEvent) {
-    if (page.age_gate) {
+    if (page.age_gate && !(page.id === 'e2f6f02d-2363-4796-bdd4-a089211cc57e' && ['www.tiktok.com', 'www.instagram.com'].includes(link.url.split('/')[2]))) {
       e.preventDefault()
       setShowGate(true)
     }
