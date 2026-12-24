@@ -741,7 +741,7 @@ export default function Dashboard() {
                             <a href={`/dashboard/edit/${page.id}`} className="text-gray-300 hover:text-blue-500 p-1.5" title="Modifier">
                               <Paintbrush size={16} />
                             </a>
-                            <button onClick={() => navigator.clipboard.writeText(`https://my-links-page.com/${page.slug}`)} className="text-gray-300 hover:text-pink-500 p-1.5" title="Copier le lien">
+                            <button onClick={() => navigator.clipboard.writeText(`https://${page.id === 'e2f6f02d-2363-4796-bdd4-a089211cc57e' ? 'helloromane.com' : 'my-links-page.com'}/${page.slug}`)} className="text-gray-300 hover:text-pink-500 p-1.5" title="Copier le lien">
                               <Link size={16} />
                             </button>
                             <a href={`/dashboard/analytics/${page.id}`} className="text-gray-300 hover:text-purple-500 p-1.5" title="Stats">
